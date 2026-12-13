@@ -1,5 +1,10 @@
 # occupancy-service
 
+> The code moved to the folder
+> [`occupancy-service/`](https://github.com/rails49/rails49/tree/main/occupancy-service)
+> of `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here.
+
 A process that takes one archive and one camera, runs the models where the frames are, and publishes each sensor's occupancy. It reports what the models see, which is sometimes wrong. It is not a safety interlock.
 
 [LIVE.md](LIVE.md) is the HTTP contract for its live data. Anyone can implement it.
